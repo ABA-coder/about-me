@@ -1,0 +1,240 @@
+{
+  "name": "Абылай Еркенов",
+  "role": "Junior AI Engineer и Backend Developer",
+  "location": "Астана, Казахстан",
+  "github": "https://github.com/ABA-coder",
+  "team": "https://github.com/8zellorr8",
+  "telegram": "https://t.me/abadi_hev",
+  "linkedin": "https://www.linkedin.com/in/abylay-yerkenov-26a59b387",
+  "email": "erkenovabylay@gmail.com",
+  "intro": "Студент 2 курса Software Engineering в Astana IT University. Пишу на Python и Node.js приложения с машинным обучением, LLM и локальными vision-языковыми моделями. Финалист HackAlem AI и Decentrathon 5.0. Сейчас стажируюсь в NITEC. Люблю доводить прототип до состояния, когда его можно честно проверить: тесты, fallback-сценарии, понятные ограничения.",
+  "languages": "Казахский: родной · Русский: свободно (C2) · English: B2",
+  "skills": [
+    {
+      "title": "Языки",
+      "items": [
+        "Python",
+        "JavaScript",
+        "Java",
+        "C++"
+      ]
+    },
+    {
+      "title": "Backend",
+      "items": [
+        "FastAPI",
+        "Pydantic",
+        "Node.js",
+        "Express",
+        "REST API",
+        "WebSocket",
+        "Socket.IO"
+      ]
+    },
+    {
+      "title": "ML и LLM",
+      "items": [
+        "scikit-learn",
+        "Isolation Forest",
+        "GPT-4o",
+        "OpenAI и NVIDIA API",
+        "Qwen3-VL через Ollama",
+        "Оценка LLM"
+      ]
+    },
+    {
+      "title": "Продуктовая разработка",
+      "items": [
+        "Next.js",
+        "Vercel",
+        "Firebase",
+        "Stripe",
+        "Trigger.dev",
+        "Claude Code"
+      ]
+    },
+    {
+      "title": "Данные",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "pandas",
+        "openpyxl"
+      ]
+    },
+    {
+      "title": "Frontend",
+      "items": [
+        "React",
+        "HTML и CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Инструменты",
+      "items": [
+        "Git и GitHub",
+        "Docker",
+        "unittest и pytest",
+        "httpx",
+        "FFmpeg",
+        "Vercel"
+      ]
+    },
+    {
+      "title": "AI-инструменты",
+      "items": [
+        "Codex",
+        "ChatGPT",
+        "Claude"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ProcureAI KZ",
+      "tag": "Финалист Decentrathon 5.0 · AI for Government",
+      "text": "Прототип анализа рисков в госзакупках на синтетических данных. Шесть взвешенных правил и Isolation Forest дают риск-скор 0–100, а LLM объясняет сработавшие признаки и предлагает действия аудитору, с детерминированным fallback. FastAPI с 7 эндпоинтами и схемами Pydantic.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "scikit-learn",
+        "LLM"
+      ],
+      "link": "https://github.com/ABA-coder/decentrathon"
+    },
+    {
+      "name": "Ornavr",
+      "tag": "Финалист HackAlem AI · командный",
+      "text": "Планирование перезаказа у поставщиков. API объединяет Excel-данные IEK и Systeme Electric с остатками, товарами в пути, сроками поставки и минимальными партиями. Учитывает выбросы по MAD, тренд и сезонность, покрыт 13 тестами. Чат-бот на OpenAI/NVIDIA отвечает по расчётам и истории диалога, с переключением между провайдерами.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "pandas",
+        "Pydantic",
+        "OpenAI API",
+        "NVIDIA API"
+      ]
+    },
+    {
+      "name": "Replimetr",
+      "tag": "Data Challenge'26 · ML Engineer",
+      "text": "Платформа контроля качества диалогов поддержки. Я обучал и адаптировал AI-оценщика. Пайплайн проверяет структурированный ответ LLM и цитаты-доказательства, затем считает оценку 0–100 по настраиваемому чек-листу из восьми критериев. Приложение на FastAPI и SQLite поддерживает импорт датасетов, версии чек-листов, историю оценок, апелляции и пакетную обработку.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "SQLite",
+        "LLM evaluation"
+      ],
+      "link": "https://github.com/8zellorr8/data_ch"
+    },
+    {
+      "name": "ForteLens",
+      "tag": "Datathon'26 · Full-stack Developer",
+      "text": "Проверка видео с кассовых операций. Я собрал весь процесс от загрузки до отчёта: интерфейс, FastAPI, валидация видео, очередь анализа и опрос статуса. Локальная Qwen3-VL через Ollama находит события, отчёт содержит таймкоды и 1–3 кадра-доказательства, события сопоставляются со справочником по точному ID правила.",
+      "stack": [
+        "JavaScript",
+        "HTML и CSS",
+        "FastAPI",
+        "Qwen3-VL",
+        "Ollama",
+        "FFmpeg"
+      ],
+      "link": "https://github.com/8zellorr8/datathon_ketnavr"
+    },
+    {
+      "name": "Kentavr",
+      "tag": "Цифровой двойник локомотива · командный",
+      "text": "Симулятор телеметрии с нормальным, деградирующим и критическим сценариями и пороговыми индикаторами риска. Графики, карта маршрута и повтор записи работают через REST и WebSocket. Есть экспорт в CSV.",
+      "stack": [
+        "React",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Socket.IO"
+      ],
+      "link": "https://github.com/jjestar/Kentavr-Digital-Twin"
+    },
+    {
+      "name": "Оқужол",
+      "tag": "LMS для колледжа · командный",
+      "text": "Система обучения на казахском языке: электронные журналы с оценками и посещаемостью, курсы и задания, генератор расписания с проверкой конфликтов и роли для преподавателей, студентов и администрации.",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "TypeScript"
+      ],
+      "link": "https://github.com/8zellorr8/smart_joba"
+    },
+    {
+      "name": "Soup Training-Job Queue",
+      "tag": "Тестовое задание · Backend Engineer",
+      "text": "Тестовое задание на стажировку в Soup. Сервис очереди задач на FastAPI и SQLite: аренда задач с восстановлением, fencing-токены, Idempotency-Key, отмена. Chaos-тесты убивают воркеры каждые ~2 секунды, независимый оракул проверяет, что у каждой задачи ровно один результат. В отчёте разобраны пределы сервиса под нагрузкой.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Docker",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "link": "https://github.com/ABA-coder/soup-backend-submission"
+    }
+  ],
+  "experience": [
+    {
+      "title": "NITEC · стажёр",
+      "meta": "3 месяца, продолжается",
+      "text": "Проект с датасетом для AI-ассистента поддержки клиентов: чистка диалогов операторов и клиентов, подготовка примеров ответов и вариантов запросов, проверка понимания вопросов."
+    }
+  ],
+  "education": [
+    {
+      "title": "Astana IT University (AITU)",
+      "meta": "BSc Software Engineering, 2 курс",
+      "text": ""
+    },
+    {
+      "title": "Algorithms Specialization",
+      "meta": "UC San Diego, Coursera, февраль 2026",
+      "text": "Пять курсов: Algorithmic Toolbox, Data Structures, Algorithms on Graphs, Algorithms on Strings, Advanced Algorithms and Complexity."
+    }
+  ],
+  "hackathons": [
+    {
+      "title": "Финалист",
+      "items": [
+        "HackAlem AI (команда)",
+        "Decentrathon 5.0 (2026), AI for Government"
+      ]
+    },
+    {
+      "title": "Участник",
+      "items": [
+        "HackNU'26",
+        "Decentrathon 4.0",
+        "Data Challenge'26",
+        "Datathon'26"
+      ]
+    }
+  ],
+  "ai": [
+    {
+      "title": "Codex",
+      "text": "Основной инструмент на хакатонах и в проектах: пишу с ним код и быстро собираю прототипы."
+    },
+    {
+      "title": "ChatGPT",
+      "text": "Составляю и улучшаю промпты для AI-частей продуктов."
+    },
+    {
+      "title": "Claude и Claude Code",
+      "text": "Тестирую продукты: ищу и исправляю ошибки, проверяю сценарии и граничные случаи."
+    }
+  ],
+  "madeWith": "Эту страницу я сделал с помощью Claude: собрал данные из своих репозиториев и резюме, сгенерировал код на Next.js и отредактировал текст."
+}
